@@ -61,7 +61,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Official_CSS_Logo.svg/960px-Official_CSS_Logo.svg.png" width="35"/> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/960px-JavaScript-logo.png" width="35"/> &nbsp; 
 <img src="https://skillicons.dev/icons?i=django" width="35"/> &nbsp; 
 <a href="https://react.dev"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg" width="35"/></a> &nbsp; 
-<a href="https://vitejs.dev"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Vitejs-logo.svg/960px-Vitejs-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="35"/></a> &nbsp; 
+<a href="https://vite.dev"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vite-dark.svg" width="35"/></a> &nbsp; 
 <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="35"/></a> &nbsp;
 <a href="https://www.npmjs.com"><img src="https://skillicons.dev/icons?i=npm" width="35"/></a> &nbsp;
 <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="35"/></a> 
@@ -71,7 +71,7 @@
 <a href="https://heroku.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/heroku.svg" width="35"/></a> &nbsp;
 <a href="https://railway.app"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/railway-auto.svg" width="35"/></a> &nbsp; 
 <a href="https://render.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/render-auto.svg" width="35"/></a> &nbsp;
-<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="35"/></a>
+<a href="https://www.docker.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-dark.svg" width="35"/></a>
 <!-- 𝐕𝐞𝐫𝐬𝐢𝐨𝐧 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 --> 
 <a href="https://git-scm.com"><img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="34"/></a> &nbsp; 
 <a href="https://github.com/TajkirHossen-14"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Github-desktop-logo-symbol.svg/960px-Github-desktop-logo-symbol.svg.png" width="40"/></a> &nbsp; 
