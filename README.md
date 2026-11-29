@@ -75,8 +75,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-dark.svg"/>
     <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-light.svg" width="35"/>
   </picture>
-</a>&nbsp;
-<!-- <a href="https://heroku.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/heroku.svg" width="35"/></a> --> 
+</a> &nbsp;  
 <!-- 𝐕𝐞𝐫𝐬𝐢𝐨𝐧 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 --> 
 <a href="https://git-scm.com"><img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="34"/></a> &nbsp; 
 <a href="https://github.com/TajkirHossen-14"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Github-desktop-logo-symbol.svg/960px-Github-desktop-logo-symbol.svg.png" width="40"/></a> &nbsp; 
