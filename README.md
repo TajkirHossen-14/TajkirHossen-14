@@ -69,12 +69,7 @@
 <a href="https://www.vercel.com"><img src="https://skillicons.dev/icons?i=vercel" width="35"/></a> &nbsp; 
 <a href="https://www.netlify.com"><img src="https://images.icon-icons.com/2699/PNG/512/netlify_logo_icon_169923.png" width="33"/></a> &nbsp; 
 <a href="https://render.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/render-auto.svg" width="35"/></a> &nbsp;
-<a href="https://www.docker.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-light.svg" width="35"/>
-  </picture>
-</a> 
+<a href="https://www.docker.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-dark.svg" width="35"/></a> 
 <!--<a href="https://railway.app"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/railway-auto.svg" width="35"/></a> &nbsp;-->
 <!-- 𝐕𝐞𝐫𝐬𝐢𝐨𝐧 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 --> 
 <a href="https://git-scm.com"><img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="34"/></a> &nbsp; 
