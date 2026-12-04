@@ -117,7 +117,6 @@
 
 
 <div align="center">
-–·–
 
 <!-- 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐝 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬 -->
 
@@ -176,6 +175,17 @@ Type in Banglish, see Bangla instantly, a private, browser-only phonetic writing
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3>🗂️ <a href="https://github.com/TajkirHossen-14/TidyFolder">TidyFolder</a></h3>
+A safe, preview-first folder organizer for Windows, fully offline with one-click undo.
+<br><br>
+<ul>
+<li>Preview every file and destination before anything moves</li>
+<li>Journaled history with one-click undo, watch folders to auto-sort new downloads</li>
+<li>Rules editor, duplicate finder (SHA-256) and a full command line</li>
+</ul>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/> <img src="https://img.shields.io/badge/PyInstaller-6e7681?style=flat-square" alt="PyInstaller"/> <img src="https://img.shields.io/badge/CLI-6e7681?style=flat-square" alt="CLI"/>
+</td>
+<td width="50%" valign="top">
 <h3>🔖 <a href="https://github.com/TajkirHossen-14/MarkVault">MarkVault</a></h3>
 A private, local-first home for your bookmarks, no account, no server, no tracking.
 <br><br>
@@ -186,6 +196,8 @@ A private, local-first home for your bookmarks, no account, no server, no tracki
 </ul>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Web_Components-6e7681?style=flat-square" alt="Web Components"/> <img src="https://img.shields.io/badge/IndexedDB-6e7681?style=flat-square" alt="IndexedDB"/> <img src="https://img.shields.io/badge/Service_Worker-6e7681?style=flat-square" alt="Service Worker"/>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🔗 <a href="https://github.com/TajkirHossen-14/LinkVerse">LinkVerse</a></h3>
 A free tool that shortens links and turns them into customizable QR codes and barcodes.
@@ -197,8 +209,6 @@ A free tool that shortens links and turns them into customizable QR codes and ba
 </ul>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/qr--code--styling-6e7681?style=flat-square" alt="qr-code-styling"/> <img src="https://img.shields.io/badge/JsBarcode-6e7681?style=flat-square" alt="JsBarcode"/> <img src="https://img.shields.io/badge/jsPDF-6e7681?style=flat-square" alt="jsPDF"/> <img src="https://img.shields.io/badge/TinyURL_API-6e7681?style=flat-square" alt="TinyURL API"/>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🎨 <a href="https://github.com/TajkirHossen-14/PixelPalette">PixelPalette</a></h3>
 A color picker and palette generator with live harmonies, gradients and contrast checking.
@@ -210,31 +220,6 @@ A color picker and palette generator with live harmonies, gradients and contrast
 </ul>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Canvas_API-6e7681?style=flat-square" alt="Canvas API"/> <img src="https://img.shields.io/badge/EyeDropper_API-6e7681?style=flat-square" alt="EyeDropper API"/>
 </td>
-<td width="50%" valign="top">
-<h3>🏠 <a href="https://github.com/TajkirHossen-14/Smart_Eco_Home_Manager">Smart Eco Home Manager</a></h3>
-A Java console application simulating a smart, energy-efficient, eco-friendly home.
-<br><br>
-<ul>
-<li>Rooms and appliances with ON/OFF control and live energy usage</li>
-<li>Water monitoring and green energy simulation</li>
-<li>Temperature advisor and report saved to a file</li>
-</ul>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/OOP-6e7681?style=flat-square" alt="OOP"/> <img src="https://img.shields.io/badge/Console_UI-6e7681?style=flat-square" alt="Console UI"/> <img src="https://img.shields.io/badge/File_Handling-6e7681?style=flat-square" alt="File Handling"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🎮 <a href="https://github.com/TajkirHossen-14/Esports_Tournament_Management">Esports Tournament Management</a></h3>
-A MySQL database for managing esports tournaments, teams, matches and results.
-<br><br>
-<ul>
-<li>6 relational tables with foreign keys, CHECK and ENUM constraints</li>
-<li>Sample data: 20 games, 30 players, 20 teams, 40 matches</li>
-<li>24 queries: joins, GROUP BY/HAVING, subqueries, CASE WHEN</li>
-</ul>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/SQL-6e7681?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/DBMS-6e7681?style=flat-square" alt="DBMS"/>
-</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -266,10 +251,8 @@ A MySQL database for managing esports tournaments, teams, matches and results.
 > A smart home management system focused on energy efficiency and eco-friendly living.
 
 > ### 🎮 [Esports Tournament Management](https://github.com/TajkirHossen-14/Esports_Tournament_Management)  
-> A tournament management system for esports events with team and match tracking.
+> A tournament management system for esports events with team and match tracking. 
 -->
-
-<div align="center"> –·–·– </div> 
 
 <!-- Line --> 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
