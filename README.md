@@ -397,21 +397,21 @@ A color picker and palette generator with live harmonies, gradients and contrast
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                89 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-🌆 Daytime                557 commits         ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
-🌃 Evening                446 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
-🌙 Night                  1405 commits        ██████████████░░░░░░░░░░░   56.27 % 
+🌞 Morning                89 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+🌆 Daytime                562 commits         ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
+🌃 Evening                461 commits         █████░░░░░░░░░░░░░░░░░░░░   18.04 % 
+🌙 Night                  1443 commits        ██████████████░░░░░░░░░░░   56.48 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   276 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
-Tuesday                  328 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
-Wednesday                409 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
-Thursday                 320 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-Friday                   315 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
-Saturday                 480 commits         █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
-Sunday                   369 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
+Monday                   276 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+Tuesday                  328 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Wednesday                419 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
+Thursday                 326 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Friday                   320 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
+Saturday                 517 commits         █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
+Sunday                   369 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
 ```
 
 
@@ -421,59 +421,58 @@ Sunday                   369 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Image (png)              5 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
-Python                   4 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-JavaScript               4 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-CSS                      3 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-Markdown                 3 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
+Image (png)              4 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   21.48 % 
+Markdown                 3 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+JavaScript               2 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
+Python                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
+CSS                      2 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
 
 🔥 Editors: 
-VS Code                  25 hrs 8 mins       ██████████████████████░░░   86.36 % 
-Antigravity IDE          3 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-Antigravity Desktop      47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
-Qoder                    9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+VS Code                  18 hrs 53 mins      ███████████████████████░░   92.93 % 
+Antigravity IDE          44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
+Antigravity Desktop      41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
 
 💻 Operating System: 
-Windows                  29 hrs 6 mins       █████████████████████████   100.00 % 
+Windows                  20 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 46 mins (92.01%)
+⏱ AI Coding Time: 17 hrs 33 mins (86.39%)
 
-✍️ 18,270 lines written by AI, 263 lines written by hand (98.58% AI-written)
+✍️ 10,664 lines written by AI, 277 lines written by hand (97.47% AI-written)
 
-🔤 24,210,523 Input Tokens, 1,979,326 Output Tokens
+🔤 19,167,030 Input Tokens, 1,270,097 Output Tokens
 
-💵 $155.70 Estimated AI Cost This Week
+💵 $115.34 Estimated AI Cost This Week
 
-🧠 48 AI Sessions, 75 AI Prompts
+🧠 35 AI Sessions, 72 AI Prompts
 
-Qoder                    13,249 lines        █████████████████████████   100.00 % 
+Qoder                    5,959 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.58% of written lines came from AI
-📝 Concise Prompter — average 260 characters per prompt
+🤖 AI-Driven — 97.47% of written lines came from AI
+📝 Concise Prompter — average 406 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 1.96% of changed lines were hand-edited
+🚀 High AI Trust — 3.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               8 repos             ███████████░░░░░░░░░░░░░░   44.44 % 
-Jupyter Notebook         2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-HTML                     2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+JavaScript               8 repos             ███████████░░░░░░░░░░░░░░   42.11 % 
+Jupyter Notebook         2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+HTML                     2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 ```
 
 
 
 
- Last Updated on 04/12/2026 12:07:02 UTC
+ Last Updated on 05/12/2026 00:42:38 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
