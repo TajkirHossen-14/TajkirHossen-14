@@ -84,14 +84,14 @@
 <a href="https://www.jetbrains.com/pycharm"><img src="https://raw.githubusercontent.com/TajkirHossen-14/TajkirHossen-14/9873f9cb4e5ee52214151e746f57162cec459c8a/Assets/Icons/Pycharm%20Logo.png" width="34"/></a> &nbsp; 
 <a href="https://www.jetbrains.com/webstorm"><img src="https://raw.githubusercontent.com/TajkirHossen-14/TajkirHossen-14/b131907450ea021d6c12764fe5e0bbc0459d52dd/Assets/Icons/WebStorm%20Logo.png" width="35"/></a> &nbsp; 
 <a href="https://www.cursor.com"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/cursor-ai-code-icon.png" width="36"/></a> &nbsp; 
-<a href="https://antigravity.google"><img src="https://github.com/TajkirHossen-14/TajkirHossen-14/blob/7d2181913c9071c3103376e64b61a3be71e8d2ea/Assets/Icons/Antigravity_Logo.png" width="32"/></a> &nbsp;
-<a href="https://zed.dev"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Zed_Editor_Logo.png/960px-Zed_Editor_Logo.png" width="35"/></a> &nbsp; 
+<a href="https://antigravity.google"><img src="https://github.com/TajkirHossen-14/TajkirHossen-14/blob/7d2181913c9071c3103376e64b61a3be71e8d2ea/Assets/Icons/Antigravity_Logo.png" width="32"/></a> &nbsp; 
 <a href="https://qoder.com"><img src="https://raw.githubusercontent.com/TajkirHossen-14/TajkirHossen-14/478d44beb8f57a91031566d929294c225fb1c927/Assets/Icons/Qoder%20Logo.png" width="35"/></a> &nbsp; 
 <a href="https://www.trae.ai"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Traelogo.png" width="35"/></a> &nbsp; 
 <a href="https://kiro.dev"><img src="https://raw.githubusercontent.com/TajkirHossen-14/TajkirHossen-14/09a18991a58af4e0d7f43d6ee2138a29b6f00893/Assets/Icons/Kiro%20Icon.png" width="35"/></a> &nbsp; 
 <a href="https://www.arduino.cc"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Arduino.svg" width="35"/></a> &nbsp; 
 <a href="https://codepen.io/TajkirHossen-14"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CodePen-Dark.svg" width="35"/></a> 
 <!--<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Visual_Studio_Icon_2026.svg" width="32"/> &nbsp; 
+<a href="https://zed.dev"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Zed_Editor_Logo.png/960px-Zed_Editor_Logo.png" width="35"/></a> &nbsp;
 <a href="https://www.sublimetext.com"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Sublime-Dark.svg" width="35"/></a> &nbsp; -->
 <!-- 𝐃𝐨𝐜𝐬 & 𝐓𝐨𝐨𝐥𝐬 -->  
 <!-- <a href="https://www.microsoft.com/en-us/microsoft-365/word"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Microsoft_Office_Word_%282025%E2%80%93present%29.svg/960px-Microsoft_Office_Word_%282025%E2%80%93present%29.svg.png" width="32"/></a> &nbsp; 
