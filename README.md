@@ -390,6 +390,7 @@ A color picker and palette generator with live harmonies, gradients and contrast
 </div>
 
 <!--START_SECTION:waka-->
+<!--
 ![Code Time](http://img.shields.io/badge/Code%20Time-224%20hrs%2048%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%203%20mins-blue?style=flat)
@@ -473,6 +474,8 @@ C++                      1 repo              █░░░░░░░░░░�
 
 
  Last Updated on 24/12/2026 15:34:56 UTC
+
+-->
 <!--END_SECTION:waka-->
 
 <div align="center">
