@@ -481,8 +481,9 @@ C++                      1 repo              █░░░░░░░░░░�
 
 <div align="center">
 
-<!-- Line --> 
+<!-- Line  
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+-->
 
 
 <!-- 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐆𝐫𝐚𝐩𝐡 𝐀𝐧𝐢𝐦𝐚𝐭𝐢𝐨𝐧𝐬 -->
