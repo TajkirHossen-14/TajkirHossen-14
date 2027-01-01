@@ -64,7 +64,7 @@
 <a href="https://vite.dev"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vite-dark.svg" width="35"/></a> &nbsp; 
 <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="35"/></a> &nbsp;
 <a href="https://www.npmjs.com"><img src="https://skillicons.dev/icons?i=npm" width="35"/></a> &nbsp;
-<a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="35"/></a> 
+<a href="https://expressjs.com"><img src="https://skill.sen-ui.com/icons/expressjs.svg" width="35" alt="Express.js"/></a> 
 <!-- 𝐇𝐨𝐬𝐭𝐢𝐧𝐠 & 𝐃𝐞𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭 --> 
 <a href="https://www.vercel.com"><img src="https://skillicons.dev/icons?i=vercel" width="35"/></a> &nbsp; 
 <a href="https://www.netlify.com"><img src="https://images.icon-icons.com/2699/PNG/512/netlify_logo_icon_169923.png" width="33"/></a> &nbsp; 
