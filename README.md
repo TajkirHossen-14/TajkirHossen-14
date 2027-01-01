@@ -68,7 +68,7 @@
 <!-- 𝐇𝐨𝐬𝐭𝐢𝐧𝐠 & 𝐃𝐞𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭 --> 
 <a href="https://www.vercel.com"><img src="https://skillicons.dev/icons?i=vercel" width="35"/></a> &nbsp; 
 <a href="https://www.netlify.com"><img src="https://images.icon-icons.com/2699/PNG/512/netlify_logo_icon_169923.png" width="33"/></a> &nbsp; 
-<a href="https://render.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/render-auto.svg" width="35"/></a> &nbsp;
+<a href="https://render.com"><img src="https://skill.sen-ui.com/icons/render.svg" width="35" alt="Render"/></a> &nbsp;
 <a href="https://www.docker.com"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/docker-dark.svg" width="35"/></a> 
 <!--<a href="https://railway.app"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/5401d691a2268d5a3ee6c3b3163c31b6a2a0be6d/assets/railway-auto.svg" width="35"/></a> &nbsp;-->
 <!-- 𝐕𝐞𝐫𝐬𝐢𝐨𝐧 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 --> 
@@ -392,89 +392,6 @@ A color picker and palette generator with live harmonies, gradients and contrast
 
 <!--START_SECTION:waka-->
 <!--
-![Code Time](http://img.shields.io/badge/Code%20Time-224%20hrs%2048%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%203%20mins-blue?style=flat)
-
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                89 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
-🌆 Daytime                586 commits         █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
-🌃 Evening                475 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
-🌙 Night                  1583 commits        ██████████████░░░░░░░░░░░   57.92 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   330 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
-Tuesday                  405 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
-Wednesday                444 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
-Thursday                 329 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
-Friday                   322 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
-Saturday                 519 commits         █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-Sunday                   384 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Dhaka
-
-💬 Programming Languages: 
-Python                   2 hrs 24 mins       ██████████░░░░░░░░░░░░░░░   39.99 % 
-Markdown                 1 hr 44 mins        ███████░░░░░░░░░░░░░░░░░░   29.10 % 
-CSS                      41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Other                    28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
-HTML                     25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
-
-🔥 Editors: 
-Codex Vscode             2 hrs 37 mins       ███████████░░░░░░░░░░░░░░   43.59 % 
-VS Code                  1 hr 56 mins        ████████░░░░░░░░░░░░░░░░░   32.36 % 
-Qoder                    1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
-Antigravity IDE          9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
-
-💻 Operating System: 
-Windows                  6 hrs               █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 3 hrs 57 mins (65.98%)
-
-✍️ 1,507 lines written by AI, 80 lines written by hand (94.96% AI-written)
-
-🔤 1,619,770 Input Tokens, 521,878 Output Tokens
-
-💵 $1.14 Estimated AI Cost This Week
-
-🧠 6 AI Sessions, 17 AI Prompts
-
-GPT                      1,570 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 94.96% of written lines came from AI
-📝 Concise Prompter — average 242 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 7.48% of changed lines were hand-edited
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               8 repos             ██████████░░░░░░░░░░░░░░░   40.00 % 
-Jupyter Notebook         2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-HTML                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-```
-
-
-
-
- Last Updated on 24/12/2026 15:34:56 UTC
 
 -->
 <!--END_SECTION:waka-->
